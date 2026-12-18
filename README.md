@@ -1,7 +1,7 @@
 # Optimal Congest Broadcast: Lean 4 formalization
 
 A machine-checked proof of Theorem 1.1 (restated as Theorem A.1) of the paper
-*Optimal Congest Broadcast*.
+*Universally Optimal CONGEST Broadcast*.
 
 ## What is proved
 
