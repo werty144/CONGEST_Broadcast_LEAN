@@ -1,0 +1,1816 @@
+⚠ [7355/7482] Replayed Congest.PacketSchedule
+warning: Congest/PacketSchedule.lean:21:0: automatically included section variable(s) unused in theorem `Congest.PacketSchedule.edgeAt_eq`:
+  [DecidableEq Vertex]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Vertex] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/PacketSchedule.lean:43:14: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Congest/PacketSchedule.lean:43:44: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Congest/PacketSchedule.lean:94:0: automatically included section variable(s) unused in theorem `Congest.PacketSchedule.Family.transmissions_adj`:
+  [DecidableEq Vertex]
+  [Fintype Index]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Vertex] [Fintype Index] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/PacketSchedule.lean:103:0: automatically included section variable(s) unused in theorem `Congest.PacketSchedule.Family.no_edge_collision`:
+  [DecidableEq Vertex]
+  [Fintype Index]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Vertex] [Fintype Index] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/PacketSchedule.lean:123:0: automatically included section variable(s) unused in theorem `Congest.PacketSchedule.Family.packet_delivered`:
+  [DecidableEq Vertex]
+  [Fintype Index]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Vertex] [Fintype Index] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7356/7482] Replayed Congest.LocalSlots
+warning: Congest/LocalSlots.lean:65:0: automatically included section variable(s) unused in theorem `Congest.LocalSlots.hop_mem_users`:
+  [LinearOrder Index]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder Index] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7359/7482] Replayed Congest.Regularizer
+warning: Congest/Regularizer.lean:114:29: unused variable `hb`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Congest/Regularizer.lean:135:43: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [7360/7482] Replayed Congest.Optimization
+warning: Congest/Optimization.lean:340:0: automatically included section variable(s) unused in theorem `CongestBroadcast.Optimization.matVec_mean`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/Optimization.lean:496:0: automatically included section variable(s) unused in theorem `CongestBroadcast.Optimization.matVec_sub`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7361/7482] Replayed Congest.Comparator
+warning: Congest/Comparator.lean:50:43: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Congest/Comparator.lean:125:0: automatically included section variable(s) unused in theorem `Congest.Comparator.floored_feasible`:
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7362/7482] Replayed Congest.LocalSteps
+warning: Congest/LocalSteps.lean:219:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Congest/LocalSteps.lean:227:63: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Congest/LocalSteps.lean:227:63: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Congest/LocalSteps.lean:262:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Congest/LocalSteps.lean:272:55: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Congest/LocalSteps.lean:338:0: automatically included section variable(s) unused in theorem `Congest.LocalSteps.blockX_pos`:
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/LocalSteps.lean:341:0: automatically included section variable(s) unused in theorem `Congest.LocalSteps.blockY_mem`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/LocalSteps.lean:345:0: automatically included section variable(s) unused in theorem `Congest.LocalSteps.blockY_contraction`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7363/7482] Replayed Congest.MirrorProx
+warning: Congest/MirrorProx.lean:27:8: automatically included section variable(s) unused in theorem `Congest.MirrorProx.primal_pack`:
+  [Fintype V]
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/MirrorProx.lean:28:8: automatically included section variable(s) unused in theorem `Congest.MirrorProx.dual_pack`:
+  [Fintype V]
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/MirrorProx.lean:137:0: automatically included section variable(s) unused in theorem `Congest.MirrorProx.box_convex`:
+  [Fintype V]
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/MirrorProx.lean:161:0: automatically included section variable(s) unused in theorem `Congest.MirrorProx.primal_pos_of_box`:
+  [Fintype V]
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/MirrorProx.lean:233:8: automatically included section variable(s) unused in theorem `Congest.MirrorProx.primal_sub`:
+  [Fintype V]
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/MirrorProx.lean:234:8: automatically included section variable(s) unused in theorem `Congest.MirrorProx.dual_sub`:
+  [Fintype V]
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/MirrorProx.lean:318:8: automatically included section variable(s) unused in theorem `Congest.MirrorProx.primal_mean`:
+  [Fintype V]
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/MirrorProx.lean:320:8: automatically included section variable(s) unused in theorem `Congest.MirrorProx.dual_mean`:
+  [Fintype V]
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/MirrorProx.lean:323:0: automatically included section variable(s) unused in theorem `Congest.MirrorProx.mean_box`:
+  [Fintype V]
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7365/7482] Replayed Congest.ApproximateSteps
+warning: Congest/ApproximateSteps.lean:44:0: automatically included section variable(s) unused in theorem `Congest.ApproximateSteps.roundedX_mem`:
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7366/7482] Replayed Congest.Grids
+warning: Congest/Grids.lean:110:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Congest/Grids.lean:118:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Congest/Grids.lean:144:34: unused variable `hn`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [7368/7482] Replayed Congest.Parameters
+warning: Congest/Parameters.lean:124:18: unused variable `hRg`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [7373/7482] Replayed Congest.FiniteEvaluation
+warning: Congest/FiniteEvaluation.lean:169:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [7376/7482] Replayed Congest.ComputableSteps
+warning: Congest/ComputableSteps.lean:185:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [7377/7482] Replayed Congest.NetworkMatrix
+warning: Congest/NetworkMatrix.lean:37:0: automatically included section variable(s) unused in theorem `Congest.NetworkMatrix.delta_nonneg`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/NetworkMatrix.lean:41:0: automatically included section variable(s) unused in theorem `Congest.NetworkMatrix.abs_arc`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/NetworkMatrix.lean:47:14: This simp argument is unused:
+  h2
+
+Hint: Omit it from the simp argument list.
+  simp [h1, h2̵,̵ ̵h̵ne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Congest/NetworkMatrix.lean:48:52: This simp argument is unused:
+  hne
+
+Hint: Omit it from the simp argument list.
+  simp [h1, h2, h̵n̵e̵,̵ ̵Ne.symm hne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Congest/NetworkMatrix.lean:97:0: automatically included section variable(s) unused in theorem `Congest.NetworkMatrix.variableCode_injective`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/NetworkMatrix.lean:121:0: automatically included section variable(s) unused in theorem `Congest.NetworkMatrix.row_count`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/NetworkMatrix.lean:136:0: automatically included section variable(s) unused in theorem `Congest.NetworkMatrix.connected_neighbors`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/NetworkMatrix.lean:142:0: automatically included section variable(s) unused in theorem `Congest.NetworkMatrix.upper_bounds`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/NetworkMatrix.lean:147:0: automatically included section variable(s) unused in theorem `Congest.NetworkMatrix.cost_bound`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/NetworkMatrix.lean:167:0: automatically included section variable(s) unused in theorem `Congest.NetworkMatrix.rowCode_expands`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/NetworkMatrix.lean:181:49: This simp argument is unused:
+  h2
+
+Hint: Omit it from the simp argument list.
+  simp [rowCode, expandRow, variableCode, h,̵ ̵h̵2̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Congest/NetworkMatrix.lean:202:0: automatically included section variable(s) unused in theorem `Congest.NetworkMatrix.abs_matrix_indicator`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/NetworkMatrix.lean:211:52: This simp argument is unused:
+  hne
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵1̵,̵h̵2̵,̵h̵n̵e̵,̵N̵e̵.̵s̵y̵m̵m̵[̲h̲1̲,̲ ̲h̲2̲,̲ ̲N̲e̲.̲s̲y̲m̲m̲ hne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [7380/7482] Replayed Congest.FlowBridge
+warning: Congest/FlowBridge.lean:262:0: automatically included section variable(s) unused in theorem `Congest.FlowBridge.undirectedArc_le_eight`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/FlowBridge.lean:282:0: automatically included section variable(s) unused in theorem `Congest.FlowBridge.positive_kernel_vertex_adj`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7381/7482] Replayed Congest.PhaseKernel
+warning: Congest/PhaseKernel.lean:53:0: automatically included section variable(s) unused in theorem `Congest.PhaseKernel.Config.disjoint`:
+  [DecidableEq Vertex]
+  [DecidableEq Remaining]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Vertex] [DecidableEq Remaining] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/PhaseKernel.lean:136:0: automatically included section variable(s) unused in theorem `Congest.PhaseKernel.Config.removedOrigins_card`:
+  [DecidableEq Remaining]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Remaining] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/PhaseKernel.lean:173:0: automatically included section variable(s) unused in theorem `Congest.PhaseKernel.Config.dart_count_le`:
+  [DecidableEq Vertex]
+  [DecidableEq Remaining]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Vertex] [DecidableEq Remaining] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7382/7482] Replayed Congest.HierarchyKernel
+warning: Congest/HierarchyKernel.lean:143:0: automatically included section variable(s) unused in theorem `Congest.HierarchyKernel.Setup.remaining_eq_zero_iff`:
+  [Fintype Vertex]
+  [DecidableEq Vertex]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Vertex] [DecidableEq Vertex] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7384/7482] Replayed Congest.RecordedHierarchy
+warning: Congest/RecordedHierarchy.lean:99:2: Try `simp at h` instead of `simpa using h`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [7387/7482] Replayed Congest.Runtime
+warning: Congest/Runtime.lean:35:0: automatically included section variable(s) unused in theorem `Congest.Runtime.Context.initial_le_guess`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/Runtime.lean:64:0: automatically included section variable(s) unused in theorem `Congest.Runtime.Context.initialization_bound`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7388/7482] Replayed Congest.Asymptotics
+warning: Congest/Asymptotics.lean:23:0: automatically included section variable(s) unused in theorem `Congest.Asymptotics.budget_le_log_cube`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/Asymptotics.lean:64:22: unused variable `hcomparison`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [7389/7482] Replayed Congest.NetworkProgram
+warning: Congest/NetworkProgram.lean:54:0: automatically included section variable(s) unused in theorem `Congest.NetworkProgram.Program.port_adj`:
+  [DecidableEq Id]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Id] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/NetworkProgram.lean:215:0: automatically included section variable(s) unused in theorem `Congest.NetworkProgram.Program.iterate_rounds`:
+  [Fintype Id]
+  [DecidableEq Id]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Id] [DecidableEq Id] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/NetworkProgram.lean:221:0: automatically included section variable(s) unused in theorem `Congest.NetworkProgram.Program.iterate_bits`:
+  [Fintype Id]
+  [DecidableEq Id]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Id] [DecidableEq Id] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7391/7482] Replayed Congest.GraphData
+warning: Congest/GraphData.lean:20:0: automatically included section variable(s) unused in theorem `Congest.GraphData.dist_le_radius`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/GraphData.lean:42:0: automatically included section variable(s) unused in theorem `Congest.GraphData.radius_le_diameter`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/GraphData.lean:74:0: automatically included section variable(s) unused in theorem `Congest.GraphData.singleton_all_equal`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7393/7482] Replayed Congest.ComputableLocality
+warning: Congest/ComputableLocality.lean:153:11: `mul_le_mul_left` has been deprecated: Use `mul_le_mul_iff_right₀` instead
+warning: Congest/ComputableLocality.lean:149:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [7394/7482] Replayed Congest.ComputableProtocol
+warning: Congest/ComputableProtocol.lean:73:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Congest/ComputableProtocol.lean:166:0: automatically included section variable(s) unused in theorem `Congest.ComputableProtocol.matrixQ_support`:
+  [Fintype V]
+  [DecidableRel G.Adj]
+  [DecidablePred fun v => v ∈ red]
+  [DecidablePred fun v => v ∈ blue]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype
+  V] [DecidableRel G.Adj] [DecidablePred fun v => v ∈ red] [DecidablePred fun v => v ∈ blue] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/ComputableProtocol.lean:212:43: This simp argument is unused:
+  ownX
+
+Hint: Omit it from the simp argument list.
+  simp [exchange, sendX, e.property.2, o̵w̵n̵X̵,̵ ̵hhead]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [7395/7482] Replayed Congest.LocalRecipes
+warning: Congest/LocalRecipes.lean:61:0: automatically included section variable(s) unused in theorem `Congest.LocalRecipes.rowValue_square`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/LocalRecipes.lean:66:0: automatically included section variable(s) unused in theorem `Congest.LocalRecipes.rowValue_one`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/LocalRecipes.lean:70:0: automatically included section variable(s) unused in theorem `Congest.LocalRecipes.abs_arcQ`:
+  [DecidableRel G.Adj]
+  [DecidablePred fun v => v ∈ red]
+  [DecidablePred fun v => v ∈ blue]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableRel G.Adj] [DecidablePred fun v => v ∈ red] [DecidablePred fun v => v ∈ blue] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/LocalRecipes.lean:79:0: automatically included section variable(s) unused in theorem `Congest.LocalRecipes.abs_injectionQ`:
+  [DecidableRel G.Adj]
+  [DecidablePred fun v => v ∈ red]
+  [DecidablePred fun v => v ∈ blue]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableRel G.Adj] [DecidablePred fun v => v ∈ red] [DecidablePred fun v => v ∈ blue] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/LocalRecipes.lean:87:0: automatically included section variable(s) unused in theorem `Congest.LocalRecipes.column_signed_arc`:
+  [DecidableRel G.Adj]
+  [DecidablePred fun v => v ∈ red]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableRel G.Adj] [DecidablePred fun v => v ∈ red] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/LocalRecipes.lean:103:0: automatically included section variable(s) unused in theorem `Congest.LocalRecipes.column_signed_injection`:
+  [DecidableRel G.Adj]
+  [DecidablePred fun v => v ∈ red]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableRel G.Adj] [DecidablePred fun v => v ∈ red] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/LocalRecipes.lean:152:0: automatically included section variable(s) unused in theorem `Congest.LocalRecipes.outgoing_injective`:
+  [Fintype V]
+  [DecidableEq V]
+  [DecidableRel G.Adj]
+  [DecidablePred fun v => v ∈ blue]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] [DecidableRel G.Adj] [DecidablePred fun v => v ∈ blue] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/LocalRecipes.lean:157:0: automatically included section variable(s) unused in theorem `Congest.LocalRecipes.incoming_injective`:
+  [Fintype V]
+  [DecidableEq V]
+  [DecidableRel G.Adj]
+  [DecidablePred fun v => v ∈ blue]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] [DecidableRel G.Adj] [DecidablePred fun v => v ∈ blue] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/LocalRecipes.lean:197:0: automatically included section variable(s) unused in theorem `Congest.LocalRecipes.sum_at_injection`:
+  [DecidableRel G.Adj]
+  [DecidablePred fun v => v ∈ blue]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableRel G.Adj] [DecidablePred fun v => v ∈ blue] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7396/7482] Replayed Congest.UniformProtocol
+warning: Congest/UniformProtocol.lean:61:0: automatically included section variable(s) unused in theorem `Congest.UniformProtocol.ownY_value`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/UniformProtocol.lean:66:0: automatically included section variable(s) unused in theorem `Congest.UniformProtocol.ownY_present`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/UniformProtocol.lean:105:0: automatically included section variable(s) unused in theorem `Congest.UniformProtocol.decodeX_arc`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/UniformProtocol.lean:111:0: automatically included section variable(s) unused in theorem `Congest.UniformProtocol.decodeX_injection`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/UniformProtocol.lean:122:0: automatically included section variable(s) unused in theorem `Congest.UniformProtocol.receive_incoming`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/UniformProtocol.lean:267:0: automatically included section variable(s) unused in theorem `Congest.UniformProtocol.uniformPrefixTranscript_length`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/UniformProtocol.lean:310:0: automatically included section variable(s) unused in theorem `Congest.UniformProtocol.sendX_owned`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/UniformProtocol.lean:320:0: automatically included section variable(s) unused in theorem `Congest.UniformProtocol.sendY_owned`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7397/7482] Replayed Congest.Encoding
+warning: Congest/Encoding.lean:12:34: unused variable `hn`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [7399/7482] Replayed Congest.ProtocolEncoding
+warning: Congest/ProtocolEncoding.lean:82:0: automatically included section variable(s) unused in theorem `Congest.ProtocolEncoding.message_alphabet`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/ProtocolEncoding.lean:91:0: automatically included section variable(s) unused in theorem `Congest.ProtocolEncoding.message_bits_le`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7401/7482] Replayed Congest.NodeOptimizerRefinement
+warning: Congest/NodeOptimizerRefinement.lean:253:0: automatically included section variable(s) unused in theorem `Congest.NodeOptimizerRefinement.stepPrefix_y`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7403/7482] Replayed Congest.LocalRandomness
+warning: Congest/LocalRandomness.lean:23:0: automatically included section variable(s) unused in theorem `Congest.LocalRandomness.prod_subtype_as_ite`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/LocalRandomness.lean:27:0: automatically included section variable(s) unused in theorem `Congest.LocalRandomness.independent_subtype_product`:
+  [DecidableEq Ω]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Ω] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/LocalRandomness.lean:79:0: automatically included section variable(s) unused in theorem `Congest.LocalRandomness.function_indicator`:
+  [DecidableEq I]
+  [Fintype Ω]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] [Fintype Ω] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7404/7482] Replayed Congest.NodeFlow
+warning: Congest/NodeFlow.lean:142:0: automatically included section variable(s) unused in theorem `Congest.NodeFlow.index_optimizer`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/NodeFlow.lean:221:0: automatically included section variable(s) unused in theorem `Congest.NodeFlow.realVector_nonneg`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/NodeFlow.lean:454:0: automatically included section variable(s) unused in theorem `Congest.NodeFlow.bridge_step_congr`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7407/7482] Replayed Congest.ProgramFrame
+warning: Congest/ProgramFrame.lean:41:8: automatically included section variable(s) unused in theorem `Congest.NetworkProgram.Program.unframe_frameChoices`:
+  [Fintype Id]
+  [DecidableEq Id]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Id] [DecidableEq Id] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/ProgramFrame.lean:64:0: automatically included section variable(s) unused in theorem `Congest.NetworkProgram.Program.frame_rounds`:
+  [Fintype Id]
+  [DecidableEq Id]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Id] [DecidableEq Id] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/ProgramFrame.lean:68:0: automatically included section variable(s) unused in theorem `Congest.NetworkProgram.Program.frame_bits`:
+  [Fintype Id]
+  [DecidableEq Id]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Id] [DecidableEq Id] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7408/7482] Replayed Congest.IndependentTrajectories
+warning: Congest/IndependentTrajectories.lean:26:0: automatically included section variable(s) unused in theorem `Congest.IndependentTrajectories.transpose_snoc`:
+  [Fintype I]
+  [DecidableEq I]
+  [Fintype Ω]
+  [DecidableEq Ω]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] [Fintype Ω] [DecidableEq Ω] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/IndependentTrajectories.lean:34:0: automatically included section variable(s) unused in theorem `Congest.IndependentTrajectories.transpose_constant`:
+  [Fintype I]
+  [DecidableEq I]
+  [Fintype Ω]
+  [DecidableEq Ω]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] [Fintype Ω] [DecidableEq Ω] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7409/7482] Replayed Congest.TracePaths
+warning: Congest/TracePaths.lean:267:0: automatically included section variable(s) unused in theorem `Congest.TracePaths.installed_edge_users_le`:
+  [Fintype A]
+  [Fintype B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype A] [Fintype B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7410/7482] Replayed Congest.WalkExecution
+warning: Congest/WalkExecution.lean:51:8: automatically included section variable(s) unused in theorem `Congest.WalkExecution.mem_queues`:
+  [Fintype Token]
+  [Fintype Vertex]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Token] [Fintype Vertex] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/WalkExecution.lean:56:0: automatically included section variable(s) unused in theorem `Congest.WalkExecution.queues_nodup`:
+  [Fintype Token]
+  [Fintype Vertex]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Token] [Fintype Vertex] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/WalkExecution.lean:105:8: automatically included section variable(s) unused in theorem `Congest.WalkExecution.mem_crossers`:
+  [LinearOrder Token]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder Token] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/WalkExecution.lean:125:35: This simp argument is unused:
+  hi
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵h̵i̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Congest/WalkExecution.lean:229:0: automatically included section variable(s) unused in theorem `Congest.WalkExecution.seen_mono_step`:
+  [Fintype Token]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Token] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/WalkExecution.lean:235:0: automatically included section variable(s) unused in theorem `Congest.WalkExecution.previous_immutable_step`:
+  [Fintype Token]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Token] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/WalkExecution.lean:242:0: automatically included section variable(s) unused in theorem `Congest.WalkExecution.previous_first_delivery`:
+  [Fintype Token]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Token] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/WalkExecution.lean:466:0: automatically included section variable(s) unused in theorem `Congest.WalkExecution.update_location_seen`:
+  [Fintype Token]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Token] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7411/7482] Replayed Congest.LocalWalkProgram
+warning: Congest/LocalWalkProgram.lean:130:0: automatically included section variable(s) unused in theorem `Congest.LocalWalkProgram.slotRun_resident`:
+  [Fintype Token]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Token] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/LocalWalkProgram.lean:136:0: automatically included section variable(s) unused in theorem `Congest.LocalWalkProgram.slotRun_chosen`:
+  [Fintype Token]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Token] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/LocalWalkProgram.lean:146:0: automatically included section variable(s) unused in theorem `Congest.LocalWalkProgram.slotRun_clock`:
+  [Fintype Token]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Token] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/LocalWalkProgram.lean:155:0: automatically included section variable(s) unused in theorem `Congest.LocalWalkProgram.slotRun_seen`:
+  [Fintype Token]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Token] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/LocalWalkProgram.lean:161:0: automatically included section variable(s) unused in theorem `Congest.LocalWalkProgram.slotRun_previous`:
+  [Fintype Token]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Token] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/LocalWalkProgram.lean:167:0: automatically included section variable(s) unused in theorem `Congest.LocalWalkProgram.slotRun_round`:
+  [Fintype Token]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Token] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/LocalWalkProgram.lean:173:0: automatically included section variable(s) unused in theorem `Congest.LocalWalkProgram.slotRun_stamp`:
+  [Fintype Token]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Token] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/LocalWalkProgram.lean:201:0: automatically included section variable(s) unused in theorem `Congest.LocalWalkProgram.slotRun_arrivals_nonadj`:
+  [Fintype Token]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Token] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/LocalWalkProgram.lean:212:0: automatically included section variable(s) unused in theorem `Congest.LocalWalkProgram.iterate_eval`:
+  [Fintype Token]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Token] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/LocalWalkProgram.lean:259:0: automatically included section variable(s) unused in theorem `Congest.LocalWalkProgram.projection_queue`:
+  [Fintype Id]
+  [Fintype Token]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Id] [Fintype Token] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/LocalWalkProgram.lean:439:0: automatically included section variable(s) unused in theorem `Congest.LocalWalkProgram.slotRun_users`:
+  [Fintype Token]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Token] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/LocalWalkProgram.lean:445:0: automatically included section variable(s) unused in theorem `Congest.LocalWalkProgram.slotRun_overflow`:
+  [Fintype Token]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Token] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/LocalWalkProgram.lean:498:0: automatically included section variable(s) unused in theorem `Congest.LocalWalkProgram.queue_eq_nil_of_nonadj`:
+  [DecidableRel G.Adj]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableRel G.Adj] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7413/7482] Replayed Congest.RouteExecution
+warning: Congest/RouteExecution.lean:29:0: automatically included section variable(s) unused in theorem `Congest.RouteExecution.idealPosition_active`:
+  [Fintype Token]
+  [Fintype Vertex]
+  [DecidableEq Vertex]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Token] [Fintype Vertex] [DecidableEq Vertex] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/RouteExecution.lean:42:0: automatically included section variable(s) unused in theorem `Congest.RouteExecution.idealPosition_inactive`:
+  [Fintype Token]
+  [Fintype Vertex]
+  [DecidableEq Vertex]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Token] [Fintype Vertex] [DecidableEq Vertex] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/RouteExecution.lean:249:0: automatically included section variable(s) unused in theorem `Congest.RouteExecution.path_edgeUsers_subset`:
+  [Fintype Token]
+  [LinearOrder Token]
+  [Fintype Vertex]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Token] [LinearOrder Token] [Fintype Vertex] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/RouteExecution.lean:337:0: automatically included section variable(s) unused in theorem `Congest.RouteExecution.reverse_pathUsers_subset`:
+  [Fintype Token]
+  [LinearOrder Token]
+  [Fintype Vertex]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Token] [LinearOrder Token] [Fintype Vertex] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7414/7482] Replayed Congest.TraceExecution
+warning: Congest/TraceExecution.lean:38:8: automatically included section variable(s) unused in theorem `Congest.TraceExecution.move_vertex`:
+  [Fintype A]
+  [DecidableEq A]
+  [Fintype B]
+  [DecidableEq B]
+  [Fintype Vertex]
+  [DecidableEq Vertex]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype A] [DecidableEq A] [Fintype B] [DecidableEq B] [Fintype Vertex] [DecidableEq Vertex] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/TraceExecution.lean:44:0: automatically included section variable(s) unused in theorem `Congest.TraceExecution.move_some`:
+  [Fintype A]
+  [DecidableEq A]
+  [Fintype B]
+  [DecidableEq B]
+  [Fintype Vertex]
+  [DecidableEq Vertex]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype A] [DecidableEq A] [Fintype B] [DecidableEq B] [Fintype Vertex] [DecidableEq Vertex] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/TraceExecution.lean:74:8: This simp argument is unused:
+  Nat.min_eq_left (Nat.le_of_lt t.isLt)
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵N̵a̵t̵.̵m̵i̵n̵_̵e̵q̵_̵l̵e̵f̵t̵ ̵(̵N̵a̵t̵.̵l̵e̵_̵o̵f̵_̵l̵t̵ ̵t̵.̵i̵s̵L̵t̵)̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Congest/TraceExecution.lean:150:0: automatically included section variable(s) unused in theorem `Congest.TraceExecution.idealPosition_matches`:
+  [Fintype Token]
+  [LinearOrder Token]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Token] [LinearOrder Token] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/TraceExecution.lean:205:0: automatically included section variable(s) unused in theorem `Congest.TraceExecution.request_physical`:
+  [Fintype Token]
+  [LinearOrder Token]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Token] [LinearOrder Token] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/TraceExecution.lean:283:0: automatically included section variable(s) unused in theorem `Congest.TraceExecution.prefix_start`:
+  [Fintype A]
+  [DecidableEq A]
+  [Fintype B]
+  [DecidableEq B]
+  [Fintype Vertex]
+  [DecidableEq Vertex]
+  [Fintype Token]
+  [LinearOrder Token]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype
+  A] [DecidableEq
+  A] [Fintype
+  B] [DecidableEq B] [Fintype Vertex] [DecidableEq Vertex] [Fintype Token] [LinearOrder Token] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/TraceExecution.lean:291:0: automatically included section variable(s) unused in theorem `Congest.TraceExecution.prefix_tape`:
+  [Fintype Token]
+  [LinearOrder Token]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Token] [LinearOrder Token] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7415/7482] Replayed Congest.Delivery
+warning: Congest/Delivery.lean:42:0: automatically included section variable(s) unused in theorem `Congest.Delivery.successfulAt_card`:
+  [DecidableEq Vertex]
+  [DecidableEq Remaining]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Vertex] [DecidableEq Remaining] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/Delivery.lean:47:0: automatically included section variable(s) unused in theorem `Congest.Delivery.successes_eq_count`:
+  [DecidableEq Vertex]
+  [DecidableEq Remaining]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Vertex] [DecidableEq Remaining] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/Delivery.lean:53:0: automatically included section variable(s) unused in theorem `Congest.Delivery.removed_iff`:
+  [DecidableEq Remaining]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Remaining] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/Delivery.lean:97:0: automatically included section variable(s) unused in theorem `Congest.Delivery.successful_endpoint`:
+  [DecidableEq Vertex]
+  [DecidableEq Remaining]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Vertex] [DecidableEq Remaining] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/Delivery.lean:107:0: automatically included section variable(s) unused in theorem `Congest.Delivery.labelVertex_eq_untag`:
+  [DecidableEq Vertex]
+  [DecidableEq Remaining]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Vertex] [DecidableEq Remaining] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/Delivery.lean:310:0: automatically included section variable(s) unused in theorem `Congest.Delivery.untag_label`:
+  [DecidableEq Vertex]
+  [DecidableEq Remaining]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Vertex] [DecidableEq Remaining] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/Delivery.lean:329:0: automatically included section variable(s) unused in theorem `Congest.Delivery.accepted_edge_count`:
+  [DecidableEq Remaining]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Remaining] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/Delivery.lean:394:0: automatically included section variable(s) unused in theorem `Congest.Delivery.tokenId_injective`:
+  [DecidableEq Vertex]
+  [DecidableEq Remaining]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Vertex] [DecidableEq Remaining] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/Delivery.lean:469:0: automatically included section variable(s) unused in theorem `Congest.Delivery.ordinal_injective`:
+  [LocalSlots.Labeling Vertex]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LocalSlots.Labeling Vertex] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/Delivery.lean:489:0: automatically included section variable(s) unused in theorem `Congest.Delivery.cap_pos`:
+  [DecidableEq Vertex]
+  [DecidableEq Remaining]
+  [LocalSlots.Labeling Vertex]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Vertex] [DecidableEq Remaining] [LocalSlots.Labeling Vertex] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/Delivery.lean:572:0: automatically included section variable(s) unused in theorem `Congest.Delivery.Recorded.W_castSucc`:
+  [LocalSlots.Labeling Vertex]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LocalSlots.Labeling Vertex] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/Delivery.lean:577:0: automatically included section variable(s) unused in theorem `Congest.Delivery.Recorded.W_succ`:
+  [LocalSlots.Labeling Vertex]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LocalSlots.Labeling Vertex] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/Delivery.lean:604:0: automatically included section variable(s) unused in theorem `Congest.Delivery.Recorded.W_initial`:
+  [LocalSlots.Labeling Vertex]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LocalSlots.Labeling Vertex] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7416/7482] Replayed Congest.PhaseExecution
+warning: Congest/PhaseExecution.lean:51:0: automatically included section variable(s) unused in theorem `Congest.PhaseExecution.labels_injective`:
+  [LinearOrder (Delivery.Token cfg color)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (Delivery.Token cfg color)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/PhaseExecution.lean:58:0: automatically included section variable(s) unused in theorem `Congest.PhaseExecution.label_inverse`:
+  [LinearOrder (Delivery.Token cfg color)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (Delivery.Token cfg color)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/PhaseExecution.lean:63:0: automatically included section variable(s) unused in theorem `Congest.PhaseExecution.physical`:
+  [LinearOrder (Delivery.Token cfg color)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (Delivery.Token cfg color)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/PhaseExecution.lean:332:0: automatically included section variable(s) unused in theorem `Congest.PhaseExecution.kept_subset_ackActive`:
+  [LinearOrder (Delivery.Token cfg color)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (Delivery.Token cfg color)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/PhaseExecution.lean:372:24: 'congr 2' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Congest/PhaseExecution.lean:372:36: 'omega' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Congest/PhaseExecution.lean:372:24: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Congest/PhaseExecution.lean:372:36: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+⚠ [7417/7482] Replayed Congest.LocalTaggedProgram
+warning: Congest/LocalTaggedProgram.lean:86:57: This simp argument is unused:
+  hji
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵l̵o̵t̵R̵o̵u̵n̵d̵,̵L̵o̵c̵a̵l̵W̵a̵l̵k̵P̵r̵o̵g̵r̵a̵m̵.̵s̵l̵o̵t̵R̵o̵u̵n̵d̵,̵h̵w̵,̵h̵m̵,̵h̵j̵i̵,̵N̵e̵.̵s̵y̵m̵m̵ ̵h̵j̵i̵,̵h̵p̵r̵i̵o̵r̵]̵[̲s̲l̲o̲t̲R̲o̲u̲n̲d̲,̲ ̲L̲o̲c̲a̲l̲W̲a̲l̲k̲P̲r̲o̲g̲r̲a̲m̲.̲s̲l̲o̲t̲R̲o̲u̲n̲d̲,̲ ̲h̲w̲,̲ ̲h̲m̲,̲ ̲N̲e̲.̲s̲y̲m̲m̲ ̲h̲j̲i̲,̲ ̲h̲p̲r̲i̲o̲r̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Congest/LocalTaggedProgram.lean:110:0: automatically included section variable(s) unused in theorem `Congest.LocalTaggedProgram.round_transport`:
+  [Fintype Token]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Token] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/LocalTaggedProgram.lean:130:0: automatically included section variable(s) unused in theorem `Congest.LocalTaggedProgram.slotRun_value`:
+  [Fintype Token]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Token] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/LocalTaggedProgram.lean:136:0: automatically included section variable(s) unused in theorem `Congest.LocalTaggedProgram.outgoing_metadata`:
+  [Fintype Token]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Token] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/LocalTaggedProgram.lean:179:0: automatically included section variable(s) unused in theorem `Congest.LocalTaggedProgram.iterate_eval`:
+  [Fintype Token]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Token] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7418/7482] Replayed Congest.DeliveryNetwork
+warning: Congest/DeliveryNetwork.lean:113:0: automatically included section variable(s) unused in theorem `Congest.DeliveryNetwork.deadline_le`:
+  [DecidableEq Vertex]
+  [LocalSlots.Labeling Vertex]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Vertex] [LocalSlots.Labeling Vertex] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7419/7482] Replayed Congest.Counters
+warning: Congest/Counters.lean:89:0: automatically included section variable(s) unused in theorem `Congest.Counters.Context.guess_le`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7421/7482] Replayed Congest.NodePayloadDelivery
+warning: Congest/NodePayloadDelivery.lean:63:0: automatically included section variable(s) unused in theorem `Congest.NodePayloadDelivery.directed_capacity`:
+  [DecidableRel cfg.graph.Adj]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableRel cfg.graph.Adj] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7422/7482] Replayed Congest.PhaseMetadata
+warning: Congest/PhaseMetadata.lean:40:0: automatically included section variable(s) unused in theorem `Congest.PhaseMetadata.canonicalTag_fields`:
+  [LinearOrder V]
+  [DecidableEq Remaining]
+  [LinearOrder (Delivery.Token cfg color)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder V] [DecidableEq Remaining] [LinearOrder (Delivery.Token cfg color)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/PhaseMetadata.lean:61:0: automatically included section variable(s) unused in theorem `Congest.PhaseMetadata.installed_ackData`:
+  [LinearOrder (Delivery.Token cfg color)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (Delivery.Token cfg color)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7423/7482] Replayed Congest.PhaseInstallation
+warning: Congest/PhaseInstallation.lean:87:0: automatically included section variable(s) unused in theorem `Congest.PhaseInstallation.edgeIds_eq`:
+  [DecidableRel cfg.graph.Adj]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableRel cfg.graph.Adj] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/PhaseInstallation.lean:102:0: automatically included section variable(s) unused in theorem `Congest.PhaseInstallation.kept_to_installed`:
+  [LocalSlots.Labeling V]
+  [LinearOrder (Delivery.Token cfg color)]
+  [DecidableRel cfg.graph.Adj]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LocalSlots.Labeling V] [LinearOrder (Delivery.Token cfg color)] [DecidableRel cfg.graph.Adj] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7424/7482] Replayed Congest.LocalTokenRefinement
+warning: Congest/LocalTokenRefinement.lean:36:0: automatically included section variable(s) unused in theorem `Congest.LocalTokenRefinement.prepare_eq`:
+  [Fintype Token]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Token] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/LocalTokenRefinement.lean:57:0: automatically included section variable(s) unused in theorem `Congest.LocalTokenRefinement.requested_nonadj`:
+  [Fintype Id]
+  [Fintype Token]
+  [LinearOrder Token]
+  [DecidableRel G.Adj]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Id] [Fintype Token] [LinearOrder Token] [DecidableRel G.Adj] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/LocalTokenRefinement.lean:168:0: automatically included section variable(s) unused in theorem `Congest.LocalTokenRefinement.stepRequest_local`:
+  [LinearOrder Id]
+  [Fintype Token]
+  [LinearOrder Token]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder Id] [Fintype Token] [LinearOrder Token] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/LocalTokenRefinement.lean:218:0: automatically included section variable(s) unused in theorem `Congest.LocalTokenRefinement.next_none`:
+  [Fintype Id]
+  [LinearOrder Id]
+  [Fintype Token]
+  [LinearOrder Token]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Id] [LinearOrder Id] [Fintype Token] [LinearOrder Token] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/LocalTokenRefinement.lean:223:0: automatically included section variable(s) unused in theorem `Congest.LocalTokenRefinement.next_some`:
+  [Fintype Id]
+  [LinearOrder Id]
+  [Fintype Token]
+  [LinearOrder Token]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Id] [LinearOrder Id] [Fintype Token] [LinearOrder Token] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/LocalTokenRefinement.lean:394:0: automatically included section variable(s) unused in theorem `Congest.LocalTokenRefinement.cap_full`:
+  [Fintype Id]
+  [Fintype Token]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Id] [Fintype Token] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/LocalTokenRefinement.lean:443:0: automatically included section variable(s) unused in theorem `Congest.LocalTokenRefinement.advance_no_overflow`:
+  [Fintype Token]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Token] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7425/7482] Replayed Congest.LocalPointerProgram
+warning: Congest/LocalPointerProgram.lean:33:0: automatically included section variable(s) unused in theorem `Congest.LocalPointerProgram.body_rounds`:
+  [Fintype Token]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Token] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/LocalPointerProgram.lean:48:0: automatically included section variable(s) unused in theorem `Congest.LocalPointerProgram.body_walk`:
+  [Fintype Token]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Token] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/LocalPointerProgram.lean:56:0: automatically included section variable(s) unused in theorem `Congest.LocalPointerProgram.body_pointer`:
+  [Fintype Token]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Token] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7426/7482] Replayed Congest.LocalTaggedPointerProgram
+warning: Congest/LocalTaggedPointerProgram.lean:73:0: automatically included section variable(s) unused in theorem `Congest.LocalTaggedPointerProgram.body_rounds`:
+  [Fintype Token]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Token] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/LocalTaggedPointerProgram.lean:81:0: automatically included section variable(s) unused in theorem `Congest.LocalTaggedPointerProgram.run_bits`:
+  [Fintype Token]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Token] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/LocalTaggedPointerProgram.lean:103:0: automatically included section variable(s) unused in theorem `Congest.LocalTaggedPointerProgram.body_tagged`:
+  [Fintype Token]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Token] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/LocalTaggedPointerProgram.lean:125:43: This simp argument is unused:
+  LocalPointerProgram.batchChoices
+
+Hint: Omit it from the simp argument list.
+  simp only [̵b̵o̵d̵y̵,̵L̵o̵c̵a̵l̵P̵o̵i̵n̵t̵e̵r̵P̵r̵o̵g̵r̵a̵m̵.̵b̵o̵d̵y̵,̵e̵v̵a̵l̵_̵s̵e̵q̵,̵e̵v̵a̵l̵_̵l̵o̵c̵a̵l̵,̵e̵v̵a̵l̵_̵f̵o̵c̵u̵s̵,̵f̵o̵r̵g̵e̵t̵,̵s̵e̵l̵e̵c̵t̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵L̵o̵c̵a̵l̵P̵o̵i̵n̵t̵e̵r̵P̵r̵o̵g̵r̵a̵m̵.̵s̵e̵l̵e̵c̵t̵,̵s̵t̵r̵i̵p̵B̵o̵d̵y̵,̵L̵o̵c̵a̵l̵P̵o̵i̵n̵t̵e̵r̵P̵r̵o̵g̵r̵a̵m̵.̵b̵a̵t̵c̵h̵C̵h̵o̵i̵c̵e̵s̵,̵u̵n̵f̵r̵a̵m̵e̵_̵f̵r̵a̵m̵e̵C̵h̵o̵i̵c̵e̵s̵]̵[̲b̲o̲d̲y̲,̲ ̲L̲o̲c̲a̲l̲P̲o̲i̲n̲t̲e̲r̲P̲r̲o̲g̲r̲a̲m̲.̲b̲o̲d̲y̲,̲ ̲e̲v̲a̲l̲_̲s̲e̲q̲,̲ ̲e̲v̲a̲l̲_̲l̲o̲c̲a̲l̲,̲ ̲e̲v̲a̲l̲_̲f̲o̲c̲u̲s̲,̲ ̲f̲o̲r̲g̲e̲t̲,̲ ̲s̲e̲l̲e̲c̲t̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲L̲o̲c̲a̲l̲P̲o̲i̲n̲t̲e̲r̲P̲r̲o̲g̲r̲a̲m̲.̲s̲e̲l̲e̲c̲t̲,̲ ̲s̲t̲r̲i̲p̲B̲o̲d̲y̲,̲ ̲u̲n̲f̲r̲a̲m̲e̲_̲f̲r̲a̲m̲e̲C̲h̲o̲i̲c̲e̲s̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [7427/7482] Replayed Congest.NodePhase
+warning: Congest/NodePhase.lean:225:18: This simp argument is unused:
+  iterate_rounds
+
+Hint: Omit it from the simp argument list.
+  simp only [program, rounds, colorProgram, creationProgram, flowProgram, frame_rounds,
+  ̵  ̵ ̵ ̵sampling,
+  ̲  ̲ ̲ ̲focus_rounds, LocalTokenRandom.run_rounds, check, acknowledgements,
+  ̵  ̵ ̵ ̵finalization,
+  ̲ i̵t̵e̵r̵a̵t̵e̵_̵r̵o̵u̵n̵d̵s̵,̵  ̲ ̲LocalPointerProgram.run_rounds,
+  ̵  ̵ ̵ ̵LocalTaggedPointerProgram.run_rounds]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [7428/7482] Replayed Congest.NodeFallback
+warning: Congest/NodeFallback.lean:73:0: automatically included section variable(s) unused in theorem `Congest.NodeFallback.prefix_distance`:
+  [Fintype Id]
+  [LinearOrder Id]
+  [DecidableRel G.Adj]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Id] [LinearOrder Id] [DecidableRel G.Adj] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/NodeFallback.lean:126:0: automatically included section variable(s) unused in theorem `Congest.NodeFallback.deterministic`:
+  [Fintype Id]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Id] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7429/7482] Replayed Congest.GuardedProgram
+warning: Congest/GuardedProgram.lean:38:0: automatically included section variable(s) unused in theorem `Congest.NetworkProgram.Program.guarded_rounds`:
+  [Fintype Id]
+  [DecidableEq Id]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Id] [DecidableEq Id] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/GuardedProgram.lean:42:0: automatically included section variable(s) unused in theorem `Congest.NetworkProgram.Program.guarded_bits`:
+  [Fintype Id]
+  [DecidableEq Id]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Id] [DecidableEq Id] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7434/7482] Replayed Congest.Bootstrap
+warning: Congest/Bootstrap.lean:189:0: automatically included section variable(s) unused in theorem `Congest.Bootstrap.clocked_sendAt`:
+  [LinearOrder Id]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder Id] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/Bootstrap.lean:267:57: unused variable `ids`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Congest/Bootstrap.lean:348:0: automatically included section variable(s) unused in theorem `Congest.Bootstrap.canonical_valid`:
+  [DecidableRel G.Adj]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableRel G.Adj] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7435/7482] Replayed Congest.CompletionTimeline
+warning: Congest/CompletionTimeline.lean:30:0: automatically included section variable(s) unused in theorem `Congest.CompletionTimeline.prefixChoices_self`:
+  [Fintype Id]
+  [DecidableEq Id]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Id] [DecidableEq Id] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/CompletionTimeline.lean:34:0: automatically included section variable(s) unused in theorem `Congest.CompletionTimeline.prefixChoices_before`:
+  [Fintype Id]
+  [DecidableEq Id]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Id] [DecidableEq Id] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7436/7482] Replayed Congest.ControlProbability
+warning: Congest/ControlProbability.lean:78:28: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  simp only [̵n̵o̵t̵D̵o̵n̵e̵,̵h̵f̵,̵i̵f̵_̵f̵a̵l̵s̵e̵]̵[̲n̲o̲t̲D̲o̲n̲e̲,̲ ̲h̲f̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [7439/7482] Replayed Congest.TokenExtension
+warning: Congest/TokenExtension.lean:27:8: automatically included section variable(s) unused in theorem `Congest.TokenExtension.start_embed`:
+  [Fintype I]
+  [LinearOrder I]
+  [Fintype J]
+  [LinearOrder J]
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [LinearOrder I] [Fintype J] [LinearOrder J] [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/TokenExtension.lean:31:8: automatically included section variable(s) unused in theorem `Congest.TokenExtension.tape_embed`:
+  [Fintype I]
+  [LinearOrder I]
+  [Fintype J]
+  [LinearOrder J]
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [LinearOrder I] [Fintype J] [LinearOrder J] [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/TokenExtension.lean:35:0: automatically included section variable(s) unused in theorem `Congest.TokenExtension.start_outside`:
+  [Fintype I]
+  [LinearOrder I]
+  [Fintype J]
+  [LinearOrder J]
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [LinearOrder I] [Fintype J] [LinearOrder J] [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/TokenExtension.lean:39:0: automatically included section variable(s) unused in theorem `Congest.TokenExtension.tape_outside`:
+  [Fintype I]
+  [LinearOrder I]
+  [Fintype J]
+  [LinearOrder J]
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [LinearOrder I] [Fintype J] [LinearOrder J] [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/TokenExtension.lean:175:0: automatically included section variable(s) unused in theorem `Congest.TokenExtension.image_eq_of_membership`:
+  [LinearOrder I]
+  [Fintype J]
+  hinj
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder I] [Fintype J] hinj in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/TokenExtension.lean:211:0: automatically included section variable(s) unused in theorem `Congest.TokenExtension.unlimited_location_outside`:
+  hinj
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit hinj in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/TokenExtension.lean:216:0: automatically included section variable(s) unused in theorem `Congest.TokenExtension.unlimited_previous_outside`:
+  hinj
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit hinj in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/TokenExtension.lean:220:0: automatically included section variable(s) unused in theorem `Congest.TokenExtension.unlimited_firstTime_outside`:
+  hinj
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit hinj in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7440/7482] Replayed Congest.ExtendedRoutes
+warning: Congest/ExtendedRoutes.lean:20:8: automatically included section variable(s) unused in theorem `Congest.ExtendedRoutes.length_embed`:
+  [Fintype I]
+  [LinearOrder I]
+  [Fintype J]
+  [LinearOrder J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [LinearOrder I] [Fintype J] [LinearOrder J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/ExtendedRoutes.lean:24:8: automatically included section variable(s) unused in theorem `Congest.ExtendedRoutes.position_embed`:
+  [Fintype I]
+  [LinearOrder I]
+  [Fintype J]
+  [LinearOrder J]
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [LinearOrder I] [Fintype J] [LinearOrder J] [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7441/7482] Replayed Congest.InstallationTransport
+warning: Congest/InstallationTransport.lean:21:0: automatically included section variable(s) unused in theorem `Congest.InstallationTransport.localRecord_eq`:
+  [DecidableEq Id]
+  [LinearOrder Small]
+  [LinearOrder Big]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Id] [LinearOrder Small] [LinearOrder Big] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7442/7482] Replayed Congest.ProbabilityRestriction
+warning: Congest/ProbabilityRestriction.lean:15:0: automatically included section variable(s) unused in theorem `Congest.ProbabilityRestriction.independent_restrict_product`:
+  [DecidableEq I]
+  [DecidableEq Ω]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] [DecidableEq Ω] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/ProbabilityRestriction.lean:50:0: automatically included section variable(s) unused in theorem `Congest.ProbabilityRestriction.independent_restrict_map`:
+  [DecidableEq Ω']
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Ω'] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/ProbabilityRestriction.lean:93:0: automatically included section variable(s) unused in theorem `Congest.ProbabilityRestriction.independent_restrict_trials_map`:
+  [DecidableEq Ω']
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Ω'] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/ProbabilityRestriction.lean:103:0: automatically included section variable(s) unused in theorem `Congest.ProbabilityRestriction.lift_lower`:
+  [DecidableEq Ω]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Ω] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7445/7482] Replayed Congest.LocalTokenRun
+warning: Congest/LocalTokenRun.lean:82:0: automatically included section variable(s) unused in theorem `Congest.LocalTokenRun.unlimited_step_congr`:
+  [Fintype Token]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Token] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/LocalTokenRun.lean:126:0: automatically included section variable(s) unused in theorem `Congest.LocalTokenRun.physical_prefix`:
+  [DecidableRel G.Adj]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableRel G.Adj] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/LocalTokenRun.lean:135:0: automatically included section variable(s) unused in theorem `Congest.LocalTokenRun.physical_last`:
+  [DecidableRel G.Adj]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableRel G.Adj] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/LocalTokenRun.lean:145:0: automatically included section variable(s) unused in theorem `Congest.LocalTokenRun.initial_aligned`:
+  [LinearOrder Token]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder Token] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/LocalTokenRun.lean:258:0: automatically included section variable(s) unused in theorem `Congest.LocalTokenRun.localReject_eq_false`:
+  [LinearOrder Id]
+  [Fintype Token]
+  [LinearOrder Token]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder Id] [Fintype Token] [LinearOrder Token] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/LocalTokenRun.lean:267:0: automatically included section variable(s) unused in theorem `Congest.LocalTokenRun.crossers_nonadj`:
+  [DecidableRel G.Adj]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableRel G.Adj] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7446/7482] Replayed Congest.LocalTokenSupport
+warning: Congest/LocalTokenSupport.lean:43:34: This simp argument is unused:
+  hb
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵h̵b̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [7451/7482] Replayed Congest.NodePhaseProbability
+warning: Congest/NodePhaseProbability.lean:53:0: automatically included section variable(s) unused in theorem `Congest.NodePhaseProbability.red_iff`:
+  [Fintype Vertex]
+  [DecidableEq Vertex]
+  [Fintype Origin]
+  [DecidableEq Origin]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Vertex] [DecidableEq Vertex] [Fintype Origin] [DecidableEq Origin] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/NodePhaseProbability.lean:59:0: automatically included section variable(s) unused in theorem `Congest.NodePhaseProbability.blue_iff`:
+  [Fintype Vertex]
+  [DecidableEq Vertex]
+  [Fintype Origin]
+  [DecidableEq Origin]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Vertex] [DecidableEq Vertex] [Fintype Origin] [DecidableEq Origin] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/NodePhaseProbability.lean:157:0: automatically included section variable(s) unused in theorem `Congest.NodePhaseProbability.born_own`:
+  [Fintype Vertex]
+  [DecidableEq Vertex]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Vertex] [DecidableEq Vertex] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/NodePhaseProbability.lean:162:0: automatically included section variable(s) unused in theorem `Congest.NodePhaseProbability.born_origin`:
+  [Fintype Vertex]
+  [DecidableEq Vertex]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Vertex] [DecidableEq Vertex] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/NodePhaseProbability.lean:165:35: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [7452/7482] Replayed Congest.NodeMembership
+warning: Congest/NodeMembership.lean:18:8: automatically included section variable(s) unused in theorem `Congest.NodeMembership.mem_members`:
+  [LinearOrder Id]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder Id] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/NodeMembership.lean:57:32: `Finset.eq_empty_iff_forall_not_mem` has been deprecated: Use `Finset.eq_empty_iff_forall_notMem` instead
+⚠ [7453/7482] Replayed Congest.NodePhaseRoutes
+warning: Congest/NodePhaseRoutes.lean:32:0: automatically included section variable(s) unused in theorem `Congest.NodePhaseRoutes.redId_injective`:
+  [LinearOrder V]
+  [DecidableEq Remaining]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder V] [DecidableEq Remaining] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/NodePhaseRoutes.lean:47:0: automatically included section variable(s) unused in theorem `Congest.NodePhaseRoutes.successId_injective`:
+  [LinearOrder (Delivery.Token cfg color)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (Delivery.Token cfg color)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/NodePhaseRoutes.lean:78:0: automatically included section variable(s) unused in theorem `Congest.NodePhaseRoutes.empty_core`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/NodePhaseRoutes.lean:210:10: This simp argument is unused:
+  TokenExtension.residents
+
+Hint: Omit it from the simp argument list.
+  simp [̵T̵o̵k̵e̵n̵E̵x̵t̵e̵n̵s̵i̵o̵n̵.̵r̵e̵s̵i̵d̵e̵n̵t̵s̵,̵h̵l̵o̵c̵,̵h̵a̵]̵[̲h̲l̲o̲c̲,̲ ̲h̲a̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [7454/7482] Replayed Congest.NodePhaseRemoval
+warning: Congest/NodePhaseRemoval.lean:25:0: automatically included section variable(s) unused in theorem `Congest.NodePhaseRemoval.wire_injective`:
+  [LinearOrder Vertex]
+  [DecidableEq Remaining]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder Vertex] [DecidableEq Remaining] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/NodePhaseRemoval.lean:58:0: automatically included section variable(s) unused in theorem `Congest.NodePhaseRemoval.localSuccesses_eq`:
+  [DecidableEq Remaining]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Remaining] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7455/7482] Replayed Congest.NodePhaseInstallation
+warning: Congest/NodePhaseInstallation.lean:144:8: automatically included section variable(s) unused in theorem `Congest.NodePhaseInstallation.wireCode_success`:
+  [LinearOrder V]
+  [DecidableEq Remaining]
+  [LinearOrder (Delivery.Token cfg color)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder V] [DecidableEq Remaining] [LinearOrder (Delivery.Token cfg color)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7457/7482] Replayed Congest.StateTransport
+warning: Congest/StateTransport.lean:24:0: automatically included section variable(s) unused in theorem `Congest.StateTransport.Distribution.map_pure`:
+  [DecidableEq A]
+  [DecidableEq B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq A] [DecidableEq B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/StateTransport.lean:30:0: automatically included section variable(s) unused in theorem `Congest.StateTransport.Distribution.map_id`:
+  [DecidableEq A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/StateTransport.lean:33:46: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  simp only [̵S̵a̵m̵p̵l̵i̵n̵g̵.̵D̵i̵s̵t̵r̵i̵b̵u̵t̵i̵o̵n̵.̵e̵x̵p̵e̵c̵t̵_̵m̵a̵p̵,̵F̵u̵n̵c̵t̵i̵o̵n̵.̵c̵o̵m̵p̵_̵d̵e̵f̵,̵i̵d̵_̵e̵q̵]̵[̲S̲a̲m̲p̲l̲i̲n̲g̲.̲D̲i̲s̲t̲r̲i̲b̲u̲t̲i̲o̲n̲.̲e̲x̲p̲e̲c̲t̲_̲m̲a̲p̲,̲ ̲i̲d̲_̲e̲q̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Congest/StateTransport.lean:48:0: automatically included section variable(s) unused in theorem `Congest.StateTransport.Distribution.trajectories_map_expect`:
+  [DecidableEq A]
+  [DecidableEq B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq A] [DecidableEq B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/StateTransport.lean:89:8: automatically included section variable(s) unused in theorem `Congest.StateTransport.label_physical`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/StateTransport.lean:97:8: automatically included section variable(s) unused in theorem `Congest.StateTransport.physical_label`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/StateTransport.lean:109:0: automatically included section variable(s) unused in theorem `Congest.StateTransport.physical_eq_trace`:
+  [Fintype V]
+  [DecidableEq V]
+  [DecidablePred fun v => v ∈ blue]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] [DecidablePred fun v => v ∈ blue] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/StateTransport.lean:125:8: automatically included section variable(s) unused in theorem `Congest.StateTransport.label_physical_history`:
+  [Fintype I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/StateTransport.lean:130:8: automatically included section variable(s) unused in theorem `Congest.StateTransport.physical_label_history`:
+  [Fintype I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/StateTransport.lean:225:0: automatically included section variable(s) unused in theorem `Congest.StateTransport.movement_eq`:
+  [Fintype V]
+  [DecidableEq V]
+  [Fintype I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] [Fintype I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/StateTransport.lean:267:0: automatically included section variable(s) unused in theorem `Congest.StateTransport.labelHistory_start`:
+  [Fintype I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7458/7482] Replayed Congest.MarkovRestriction
+warning: Congest/MarkovRestriction.lean:14:0: automatically included section variable(s) unused in theorem `Congest.MarkovRestriction.mixture_expect`:
+  [DecidableEq S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq S] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7460/7482] Replayed Congest.NodePhaseSample
+warning: Congest/NodePhaseSample.lean:40:0: automatically included section variable(s) unused in theorem `Congest.NodePhaseSample.redId_injective`:
+  [LinearOrder V]
+  [DecidableEq Remaining]
+  [LinearOrder (Delivery.Token cfg color)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder V] [DecidableEq Remaining] [LinearOrder (Delivery.Token cfg color)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/NodePhaseSample.lean:64:0: automatically included section variable(s) unused in theorem `Congest.NodePhaseSample.origin_red`:
+  [LinearOrder V]
+  [DecidableEq Remaining]
+  [LinearOrder (Delivery.Token cfg color)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder V] [DecidableEq Remaining] [LinearOrder (Delivery.Token cfg color)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/NodePhaseSample.lean:93:0: automatically included section variable(s) unused in theorem `Congest.NodePhaseSample.initial_some_iff`:
+  [DecidableEq Remaining]
+  [LinearOrder (Delivery.Token cfg color)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Remaining] [LinearOrder (Delivery.Token cfg color)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/NodePhaseSample.lean:139:0: automatically included section variable(s) unused in theorem `Congest.NodePhaseSample.created_stopped`:
+  [LinearOrder (Delivery.Token cfg color)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (Delivery.Token cfg color)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/NodePhaseSample.lean:142:0: automatically included section variable(s) unused in theorem `Congest.NodePhaseSample.created_blue`:
+  [LinearOrder (Delivery.Token cfg color)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (Delivery.Token cfg color)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/NodePhaseSample.lean:145:0: automatically included section variable(s) unused in theorem `Congest.NodePhaseSample.created_policy`:
+  [LinearOrder (Delivery.Token cfg color)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (Delivery.Token cfg color)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/NodePhaseSample.lean:151:0: automatically included section variable(s) unused in theorem `Congest.NodePhaseSample.smallInitial_law`:
+  [LinearOrder (Delivery.Token cfg color)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (Delivery.Token cfg color)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7461/7482] Replayed Congest.NodePhaseSampleEndpoints
+warning: Congest/NodePhaseSampleEndpoints.lean:22:0: automatically included section variable(s) unused in theorem `Congest.NodePhaseSample.success_final_state`:
+  [LinearOrder (Delivery.Token cfg color)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (Delivery.Token cfg color)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/NodePhaseSampleEndpoints.lean:40:0: automatically included section variable(s) unused in theorem `Congest.NodePhaseSample.final_blue_iff`:
+  [DecidableEq Remaining]
+  [LinearOrder (Delivery.Token cfg color)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Remaining] [LinearOrder (Delivery.Token cfg color)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/NodePhaseSampleEndpoints.lean:174:0: automatically included section variable(s) unused in theorem `Congest.NodePhaseSample.actual_check_sample`:
+  [LinearOrder (Delivery.Token cfg color)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (Delivery.Token cfg color)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/NodePhaseSampleEndpoints.lean:182:0: automatically included section variable(s) unused in theorem `Congest.NodePhaseSample.actual_check_blue`:
+  [LinearOrder (Delivery.Token cfg color)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (Delivery.Token cfg color)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7463/7482] Replayed Congest.ProgramChoiceLaws
+warning: Congest/ProgramChoiceLaws.lean:14:0: automatically included section variable(s) unused in theorem `Congest.NetworkProgram.Program.frameChoices_unframe`:
+  [Fintype Id]
+  [DecidableEq Id]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Id] [DecidableEq Id] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7465/7482] Replayed Congest.NodePhaseContract
+warning: Congest/NodePhaseContract.lean:39:0: automatically included section variable(s) unused in theorem `Congest.NodePhaseContract.eval_eq_tail`:
+  [LocalSlots.Labeling V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LocalSlots.Labeling V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7466/7482] Replayed Congest.NodeAttemptRestoration
+warning: Congest/NodeAttemptRestoration.lean:34:0: automatically included section variable(s) unused in theorem `Congest.NodeAttemptRestoration.construction_valid`:
+  [LocalSlots.Labeling Id]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LocalSlots.Labeling Id] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7472/7482] Replayed Congest.NodeAttemptProbability
+warning: Congest/NodeAttemptProbability.lean:80:0: automatically included section variable(s) unused in theorem `Congest.NodeAttemptProbability.suffix_failure`:
+  [LocalSlots.Labeling Id]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LocalSlots.Labeling Id] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7474/7482] Replayed Congest.SelectedDelivery
+warning: Congest/SelectedDelivery.lean:19:0: automatically included section variable(s) unused in theorem `Congest.SelectedDelivery.stop_success`:
+  [LocalSlots.Labeling V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LocalSlots.Labeling V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/SelectedDelivery.lean:62:0: automatically included section variable(s) unused in theorem `Congest.SelectedDelivery.deadline_bound`:
+  [LocalSlots.Labeling V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LocalSlots.Labeling V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7475/7482] Replayed Congest.MainAnalysis
+warning: Congest/MainAnalysis.lean:48:0: automatically included section variable(s) unused in theorem `Congest.MainAnalysis.worst_case`:
+  [DecidableRel G.Adj]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableRel G.Adj] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/MainAnalysis.lean:82:7: unused variable `prior`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [7477/7482] Replayed Congest.Main
+warning: Congest/Main.lean:220:7: unused variable `hpackets`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Congest/Main.lean:221:7: unused variable `hlower`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Congest/Main.lean:222:7: unused variable `hupper`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Congest/Main.lean:223:7: unused variable `prior`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [7478/7482] Replayed Congest.UniformTheorem
+warning: Congest/UniformTheorem.lean:321:9: unused variable `hpackets`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Congest/UniformTheorem.lean:322:9: unused variable `hlower`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Congest/UniformTheorem.lean:323:9: unused variable `hupper`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Congest/UniformTheorem.lean:324:9: unused variable `prior`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [7479/7482] Built Congest.Locality (4.6s)
+warning: Congest/Locality.lean:45:0: automatically included section variable(s) unused in theorem `Congest.Locality.blockX_local`:
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/Locality.lean:54:0: automatically included section variable(s) unused in theorem `Congest.Locality.blockY_local`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7480/7482] Built Congest.PhaseFlow (9.2s)
+warning: Congest/PhaseFlow.lean:110:0: automatically included section variable(s) unused in theorem `Congest.PhaseFlow.injection_le`:
+  [Fintype Vertex]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Vertex] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/PhaseFlow.lean:113:0: automatically included section variable(s) unused in theorem `Congest.PhaseFlow.arc_le`:
+  [Fintype Vertex]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Vertex] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Congest/PhaseFlow.lean:141:0: automatically included section variable(s) unused in theorem `Congest.PhaseFlow.location_injective`:
+  [Fintype Vertex]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Vertex] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [7481/7482] Built Congest (4.5s)
+Build completed successfully (7482 jobs).

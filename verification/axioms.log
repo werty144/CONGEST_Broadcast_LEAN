@@ -1,0 +1,31 @@
+'Congest.UniformTheorem.theorem_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Congest.UniformTheorem.of_post_guarantees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Congest.Main.proved_protocol' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Congest.Main.theorem_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Congest.Main.completes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Congest.Main.worst_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Congest.MainProbability.high_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Congest.NodeProtocolCorrect.physical_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Congest.NodeProtocolCorrect.program_delivers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Congest.NodeAttemptRestoration.success_delivers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Congest.NodeAttemptProbability.attempt_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Congest.NodePhaseLaw.outcome_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Congest.NodePhaseContract.exists_contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Congest.NodePhaseExpectation.expected_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Congest.ComputableGraph.output_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Congest.NodeOptimizerRefinement.optimizer_output' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Congest.LocalTokenRandom.run_seq_resident_expect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Congest.Bootstrap.synchronized_BFS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Congest.Bootstrap.bind_expect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Congest.Bootstrap.bind_refines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Congest.Bootstrap.bind_wire_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Congest.Bootstrap.singleton_startOrReturn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Congest.Benchmark.lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Congest.Main.Guarantees.{u} {V : Type u} [Fintype V] [LinearOrder V] (G : SimpleGraph V) [DecidableRel G.Adj]
+  (hG : G.Connected) (source : V) (k bits : ℕ) (hk : 0 < k) (hn : 2 ≤ Fintype.card V) (a bfs idExponent : ℕ)
+  (ids : V ↪ ℕ) (hid : ∀ (v : V), ids v ≤ Fintype.card V ^ idExponent)
+  (payload : Fin k → Congest.NodePayload.Value bits) (packetExponent payloadExponent : ℕ) (α comparison : ℝ)
+  (optimal : ℕ) : Prop
+Congest.MainAnalysis.PriorFacts.{u} {V : Type u} [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj]
+  (source : V) (k payloadBits linkBits : ℕ) (comparison : ℝ) : Type
+Congest.Bootstrap.UniformBFSReference.{u} (idExponent packetExponent : ℕ) : Type (u + 1)

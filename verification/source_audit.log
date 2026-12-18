@@ -1,0 +1,4 @@
+Source audit passed: 132 Lean files; 29882 source lines.
+No placeholders, custom axiom declarations, unsafe definitions, native_decide,
+external implementations, or kernel-checking bypasses were found.
+Related-work facts remain explicit hypotheses; see README.md and Audit.lean.

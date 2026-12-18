@@ -1,0 +1,162 @@
+{
+  "project": "congest_broadcast",
+  "verification_date": "2026-12-16",
+  "user_timezone": "Europe/Zurich",
+  "main_theorem": "Congest.UniformTheorem.theorem_1_1",
+  "post_startup_theorem": "Congest.Main.theorem_1_1",
+  "lean_version": "4.24.0",
+  "lean_commit": "797c613eb9b6d4ec95db23e3e00af9ac6657f24b",
+  "mathlib_version": "v4.24.0",
+  "mathlib_commit": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+  "mathlib_tracked_files_modified": false,
+  "project_modules": 130,
+  "lean_source_files_including_aggregate_and_audit": 132,
+  "lean_source_lines": 29882,
+  "verification": [
+    {
+      "command": "lake build",
+      "exit_code": 0,
+      "jobs": 7482,
+      "log": "verification/build.log"
+    },
+    {
+      "command": "lake env lean Audit.lean",
+      "exit_code": 0,
+      "audited_declarations": 23,
+      "log": "verification/axioms.log"
+    },
+    {
+      "command": "python3 proof_tools/check_sources.py",
+      "exit_code": 0,
+      "log": "verification/source_audit.log"
+    }
+  ],
+  "axiom_reports": {
+    "Congest.UniformTheorem.theorem_1_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Congest.UniformTheorem.of_post_guarantees": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Congest.Main.proved_protocol": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Congest.Main.theorem_1_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Congest.Main.completes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Congest.Main.worst_case": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Congest.MainProbability.high_probability": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Congest.NodeProtocolCorrect.physical_completion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Congest.NodeProtocolCorrect.program_delivers": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Congest.NodeAttemptRestoration.success_delivers": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Congest.NodeAttemptProbability.attempt_failure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Congest.NodePhaseLaw.outcome_law": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Congest.NodePhaseContract.exists_contract": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Congest.NodePhaseExpectation.expected_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Congest.ComputableGraph.output_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Congest.NodeOptimizerRefinement.optimizer_output": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Congest.LocalTokenRandom.run_seq_resident_expect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Congest.Bootstrap.synchronized_BFS": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Congest.Bootstrap.bind_expect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Congest.Bootstrap.bind_refines": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Congest.Bootstrap.bind_wire_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Congest.Bootstrap.singleton_startOrReturn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Congest.Benchmark.lower_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "explicit_reference_hypotheses": [
+    "Congest.MainAnalysis.PriorFacts",
+    "Congest.Bootstrap.UniformBFSReference"
+  ],
+  "source_paper": {
+    "title": "Optimal Congest Broadcast",
+    "uploaded_name": "optimal_congest_broadcast (2).pdf",
+    "sha256": "064003cc51deb559aba5b96a5f99349f5e3f32677a2f490f21b4d1d9c16d9cd8",
+    "target": "Theorem 1.1 (page 2), restated as Theorem A.1"
+  },
+  "manifest": "SOURCE_MANIFEST.sha256"
+}
