@@ -3,8 +3,10 @@
 This project formalizes the main theorem of the supplied paper,
 *Optimal Congest Broadcast*. It constructs local network
 programs and proves their payload correctness, communication bounds, and
-probabilistic completion-time bounds. The facts explicitly attributed to
-related work are supplied as named hypotheses.
+probabilistic completion-time bounds. The final theorem proves every
+previously assumed related-work fact and the actual BFS startup machine.
+Its logical dependencies are Lean's standard `propext`, `Classical.choice`,
+and `Quot.sound`; no related-work theorem remains a hypothesis.
 
 ## Reproduce the check
 
@@ -29,15 +31,17 @@ obtain those dependencies on a new machine.
 
 ## Public entry points
 
-- `Congest.UniformTheorem.theorem_1_1`, in `Congest/UniformTheorem.lean`,
+- `Congest.ClosedTheorem.theorem_1_1`, in `Congest/ClosedTheorem.lean`,
   is the main result. It chooses one uniform program before the graph and
   includes startup from the original local knowledge model, the singleton
   branch, delivery correctness, and both completion-time bounds.
 - `Congest.Main.theorem_1_1`, in `Congest/Main.lean`, is the uniform
   post-startup theorem. `Congest.Main.proved_protocol` supplies its guarantees
   for an individual instance.
-- `Congest.UniformTheorem.Guarantees` and `Congest.MainAnalysis.PriorFacts`
-  expose the full conclusions and the assumed literature facts.
+- `Congest.UniformTheorem.Guarantees` exposes the full conclusions.
+  `Congest.ClosedTheorem.provedPriorFacts` constructs every field of the
+  old modular graph interface; `Congest.ConcreteBFS.reference` constructs
+  the startup interface. Neither interface is a premise of the final theorem.
 - `PROOF_GUIDE.md` maps the paper's arguments to the checked intermediate
   results. `VERIFICATION.md` records the final build and axiom audit.
 
@@ -63,7 +67,7 @@ the maximum distance from the source, the conclusion has four parts:
 An explicit admissible constant is
 
 ```text
-C = 463856467968 * (bfsConstant + 1) * (a + 2),
+C = 463856467968 * 9 * (a + 2),
 α ≤ a + 1.
 ```
 
@@ -84,44 +88,45 @@ hidden in the phrase `O(log n)`.
 Including startup, the fixed coefficient of `clog₂ n` is
 
 ```text
-max (reference.bitConstant * (1 + idExponent + packetExponent))
+max (1024 * (1 + idExponent + packetExponent))
     (118 + idExponent + packetExponent + payloadExponent).
 ```
 
 The main theorem bounds every word in the complete startup/continuation
 transcript by this width and uses this same width in `Benchmark.OPT`.
+Writing this coefficient as `c`, the proved comparison constant is the
+fixed integer `c * lowerFactor + 1`. Startup takes exactly `8 * R` rounds
+on the non-singleton branch.
 
-## What is assumed from related work
+## Every former reference premise is proved
 
-`MainAnalysis.PriorFacts` names the following inputs from paper reference
-**[12]**, Emdin, Guerraoui and Paramonov, *On the Completion Time of
-Broadcast* (2026):
+| Former premise | Checked construction |
+|---|---|
+| Positive, attained temporal-cut horizon | `TemporalCuts.tau_good`, `TemporalCuts.tau_pos` |
+| Short, edge-disjoint source paths | `ShortSourcePaths.sourcePaths_at_tau` |
+| Short terminal packing with congestion four | `TerminalPacking.terminalPacking_of_sourcePaths` |
+| Lower bound against arbitrary deterministic coding | `CodingCut.information_bound`, `CodingCut.tau_le_fixed_width` |
+| Existence of an admissible deterministic broadcast | `ConcreteBenchmark.deterministic_exists`, using `NodeFallback.admissible` |
+| Uniform startup from own ID, ports, and source-only packets | `ConcreteBFS.reference`, proved from its explicit local machine |
 
-- A positive integer `tau`.
-- `ReferenceReduction.SourcePaths`: the source-to-target short path fact
-  quoted as [12, Lemma 8] in the paper's Appendix B.
-- `ReferenceReduction.TerminalPacking`: the multiset of short terminal
-  paths identified in the proof of [12, Theorem 2].
-- The cut lower bound `tau ≤ comparison * horizon` for every admissible
-  deterministic broadcast protocol, including protocols using coding.
-- Existence of a deterministic broadcast protocol, so the natural-number
-  minimum defining `OPT` is attained.
+The path theorem is proved using finite integral circulation, potentials,
+and path decomposition. The terminal packing is proved by a finite
+minimum-prefix argument, followed by actual graph-walk construction and
+cycle erasure. The coding lower bound is proved by injectivity of actual
+cross-cut message records, including silence. No citation is used as an
+axiom or as a caller-supplied theorem.
 
-`Bootstrap` separately specifies the standard uniform BFS primitive from
-paper reference **[32]**, Peleg, *Distributed Computing: A Locality-Sensitive
-Approach* (2000). The supplied primitive learns the common network size,
-source radius, packet count and source degree, each node's own BFS depth,
-and neighbor IDs within its stated round and message bounds. Its initial
-input contains only the node's own ID, incident ports, and source-only
-payload input. The BFS code and its constants are fixed before the network.
+The old `PriorFacts` and `UniformBFSReference` types remain useful internal
+interfaces. The final theorem constructs their inhabitants and does not
+quantify over them as assumptions. This statement-level check matters:
+`#print axioms` alone would not reveal unproved theorem parameters.
 
-These are **explicit hypotheses**, not hidden declarations of the result
-being proved. No optimizer theorem, phase contraction, congestion claim,
-route-installation lemma, payload-delivery fact, or claimed optimal runtime
-from the new paper is assumed. The main theorem uses the references only
-through these interfaces. `#print axioms` reports logical axioms, not theorem
-parameters, so its clean output does not mean that the related-work facts
-have also been proved here.
+The finite-flow infrastructure under `Congest/ResidualVendor` adapts proved
+Lean code from [Cslib Frontier](https://www.cslib.io/cslib-frontier/CslibFrontier/Algorithms/Lean/MaxFlow/MinCostFlow.html),
+pinned at commit `7c25159ebb6c524deab1ccb0128ec99b9b4c1baf` and ported to
+Lean 4.24.0. Its complete required source is included and checked with the
+project. Original authorship, the Apache 2.0 license, and port provenance
+are retained in that directory.
 
 ## The model and benchmark
 
@@ -134,7 +139,7 @@ update functions.
 The post-BFS program is `NodeProtocol.program`. Its arguments are learned
 integers and the supplied numeric ID representation. `Bootstrap` proves
 that local continuation selection and initialization recover that exact
-program and its analyzed state after the cited startup primitive.
+program and its analyzed state after the proved explicit startup machine.
 
 `Benchmark.Admissible` permits arbitrary local memory, graph-specific
 deterministic code, and arbitrary encoded messages. It requires correctness
@@ -178,7 +183,7 @@ evaluation tactics, external implementations, and kernel-checking bypasses.
 
 ## Source paper
 
-The input was the 30-page attachment `optimal_congest_broadcast (2).pdf`.
+The input was the 30-page attachment `optimal_congest_broadcast (2)(3).pdf`.
 Its SHA-256 digest is:
 
 ```text

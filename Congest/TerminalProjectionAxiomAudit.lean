@@ -1,0 +1,10 @@
+import Congest.TerminalProjectionComponents
+import Congest.TerminalProjectionInput
+import Congest.PrefixDecomposition
+
+#print axioms Congest.PrefixSystem.System.exists_decomposition
+#print axioms Congest.TerminalProjection.exists_two_color_cycle
+#print axioms Congest.TerminalProjection.RootWalks.lift
+#print axioms Congest.TerminalProjection.exists_input_lift
+#print axioms Congest.TerminalProjection.cycle_support_count
+#print axioms Congest.TerminalProjection.componentRoutes

@@ -64,9 +64,9 @@ theorem optimal_le (source : Id) (k payloadBits linkBits horizon : ℕ)
     (h : Admissible G source k payloadBits linkBits horizon) :
     OPT G source k payloadBits linkBits ≤ horizon := Nat.sInf_le h
 
-/-- A cited lower bound proved for every deterministic protocol is inherited
-by the actual minimum, rather than assumed for an unconstrained number named
-OPT. Existence is supplied by a standard deterministic BFS broadcast. -/
+/-- A lower bound proved for every deterministic protocol is inherited by
+the actual minimum. `ConcreteBenchmark` supplies both the lower bound and
+an explicit admissible deterministic broadcast. -/
 theorem lower_bound (source : Id) (k payloadBits linkBits tau : ℕ) (constant : ℝ)
     (hexists : ∃ horizon, Admissible G source k payloadBits linkBits horizon)
     (hlower : ∀ horizon, Admissible G source k payloadBits linkBits horizon →

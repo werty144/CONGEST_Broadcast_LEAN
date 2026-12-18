@@ -12,9 +12,9 @@ graphs, the actual synchronized standard-BFS trace is concatenated with the
 proved continuation. The stated completion time is the length of a literal
 prefix of this full trace, at whose actual boundary every packet is known.
 
-The uniform BFS reference and the named `MainAnalysis.PriorFacts` are the
-explicit contracts supplied by the cited related work. No new axiom is
-introduced here.
+This composition theorem is parameterized by a uniform BFS machine and
+`MainAnalysis.PriorFacts`. The public `ClosedTheorem.theorem_1_1` constructs
+both from proved results and has no related-work hypotheses.
 -/
 
 namespace Congest.UniformTheorem

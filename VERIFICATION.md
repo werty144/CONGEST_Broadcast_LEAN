@@ -1,10 +1,10 @@
 # Verification record
 
-**The complete project builds, and the final theorem passes the axiom audit.**
+**The full theorem is proved without related-work hypotheses.** The complete
+project builds under the pinned Lean compiler. The public entry point is
+`Congest.ClosedTheorem.theorem_1_1` in `Congest/ClosedTheorem.lean`.
 
-Verified on **16 December 2026**. The main entry point is
-`Congest.UniformTheorem.theorem_1_1` in `Congest/UniformTheorem.lean`.
-Its post-startup counterpart is `Congest.Main.theorem_1_1`.
+Verified on **17 December 2026** (Europe/Zurich).
 
 ## Checked environment
 
@@ -14,87 +14,107 @@ Its post-startup counterpart is `Congest.Main.theorem_1_1`.
 | Lean commit | `797c613eb9b6d4ec95db23e3e00af9ac6657f24b` |
 | mathlib | v4.24.0 |
 | mathlib commit | `f897ebcf72cd16f89ab4577d0c826cd14afaafc7` |
+| Included finite-flow source | Cslib Frontier commit `7c25159ebb6c524deab1ccb0128ec99b9b4c1baf`, ported and checked under Lean 4.24.0 |
 
 The checked mathlib working tree has no modified tracked files. The archive
-contains 130 project modules, plus the aggregate import and audit files:
-**132 Lean source files, totaling 29,882 lines**.
+contains **184 project modules**, plus the aggregate import and audit files:
+**186 Lean source files, totaling 37,988 lines**.
 
 ## Completed checks
 
 | Command | Result | Retained output |
 |---|---|---|
-| `lake build` | Exit 0; all 7,482 dependency jobs complete | `verification/build.log` |
-| `lake env lean Audit.lean` | Exit 0; 23 declarations audited | `verification/axioms.log` |
-| `python3 proof_tools/check_sources.py` | Exit 0; source audit passes | `verification/source_audit.log` |
+| `lake build` | Exit 0; 7,536 dependency jobs complete | `verification/build.log` |
+| `lake env lean Audit.lean` | Exit 0; 36 declarations audited | `verification/axioms.log` |
+| `python3 proof_tools/check_sources.py` | Exit 0; recursive source audit passes | `verification/source_audit.log` |
 
 The build has ordinary style/linter warnings, including unused section
-variables. It has no compilation errors. The aggregate `Congest.lean`
-imports every project module, including the full uniform theorem.
+variables. It has no compilation errors. `Congest.lean` imports every project
+module, including the complete final theorem and all included flow proofs.
 
-For the main result, Lean reports exactly:
+For the main result, Lean reports:
 
 ```text
-'Congest.UniformTheorem.theorem_1_1' depends on axioms:
+'Congest.ClosedTheorem.theorem_1_1' depends on axioms:
 [propext, Classical.choice, Quot.sound]
 ```
 
-Every other audited declaration has the same three standard logical
+All 36 audited declarations have only these standard foundational
 dependencies. There is no `sorryAx`. The complementary source audit rejects
-proof placeholders (`sorry`, `admit`), custom `axiom` declarations,
-`unsafe` definitions, `native_decide`, external implementations, and
-kernel-checking bypasses outside comments and strings. Source scanning is
-supplementary; successful Lean checking is the substantive verification.
+proof placeholders, custom `axiom` declarations, `unsafe` definitions,
+`native_decide`, external implementations, and kernel-checking bypasses
+outside comments and strings. It scans subdirectories recursively, including
+the vendored minimum-cost-flow proofs. Source scanning is supplementary;
+successful Lean checking is the substantive proof verification.
 
-## Explicit assumptions from related work
+## The statement is also checked
 
-The clean axiom report does **not** eliminate theorem hypotheses. The main
-result is conditional on the following two visible interfaces, as permitted
-by the task:
+A clean axiom report does not by itself remove theorem hypotheses.
+Accordingly, `Audit.lean` prints the public theorem's complete type, and
+the final statement was reviewed separately from its dependency report.
 
-- `MainAnalysis.PriorFacts`: a positive cut parameter, the source short-path
-  fact, the terminal-path packing stated in the cited proof, deterministic
-  broadcast existence, and the cut lower bound for the fixed packet and
-  link alphabets. The source-path and terminal-packing contracts are
-  attributed to paper reference [12]; Appendix B identifies the packing as
-  appearing in the proof of its Theorem 2.
-- `Bootstrap.UniformBFSReference`: the standard uniform BFS/metadata
-  primitive from paper reference [32], with a machine and constants chosen
-  before graphs and inputs. Its original local input is own identifier,
-  incident ports, and source-only payload input.
+The final theorem does **not** take either of the old reference interfaces
+as a premise:
 
-These interfaces contain no assumed optimizer, phase contraction,
-congestion, record-installation, payload-delivery, or optimal-runtime
-statement about the new algorithm. Those are proved in this development.
-The facts from the cited literature themselves have not been formalized
-here; they remain explicit assumptions rather than custom logical axioms.
+- `ClosedTheorem.provedPriorFacts` constructs every field of
+  `MainAnalysis.PriorFacts` using the proved temporal cut, source-path,
+  terminal-packing, deterministic-existence, and coding-bound results.
+- `ConcreteBFS.reference` constructs `Bootstrap.UniformBFSReference`
+  from an explicit local machine, its operational correctness proof,
+  its common stopping-time proof, and its message-size proof.
+
+The same `TemporalCuts.tau G source k` is used for source paths, terminal
+packing, and the coding lower bound. The program existential precedes
+every graph, source, packet count, identifier assignment, and payload.
+The actual wire bound and `Benchmark.OPT` use exactly the same fixed
+link-width coefficient.
+
+The remaining premises describe the intended input model: a finite
+connected simple graph, positive packet count, polynomial identifier and
+packet-count bounds, and upper/lower logarithmic packet widths. The
+non-singleton and singleton cases are both present in the theorem.
 
 ## Scope of the checked result
 
-The final theorem chooses a uniform program before the finite graph,
-source, packet count, and values. For non-singleton connected graphs it
-proves a common bound on all words in the actual startup/continuation
-transcript, correct delivery on every positive-weight execution, the
-worst-case completion-time bound, and the high-probability comparison with
-`Benchmark.OPT`. Completion is witnessed by an actual transcript prefix
-whose boundary memory contains every original packet value. The singleton
-branch returns the local packets immediately.
+For non-singleton connected graphs the theorem proves bounded words in the
+actual startup/continuation transcript, correct delivery on every supported
+execution, the worst-case completion-time bound, and the high-probability
+comparison with `Benchmark.OPT`. Completion is a literal prefix of the
+full wire transcript whose actual boundary memory contains all original
+packet values. The singleton branch returns the local packets immediately.
 
 The model has synchronous local rounds, finite encoded messages, exact
 finite private randomness, and free local computation and memory. The
-identifier and packet-count exponents, packet-width bounds, link-width
-coefficient, and failure exponent are fixed before the instance. The
-benchmark permits graph-specific deterministic code and coding, while
-requiring correctness for every payload vector with source-only input.
+benchmark allows graph-specific deterministic code, arbitrary local memory,
+and arbitrary encoded messages, including network coding. It requires
+correctness for every payload vector while exposing the input vector only
+at the source. Silence is counted explicitly in the information bound.
 
-The construction makes documented constant-factor changes to the paper's
-pseudocode, including rational evaluation, stricter overflow rejection,
-one-bit flooding for global checks, explicit padding, and a pipeline
-fallback. The claimed asymptotic bounds are preserved. See `README.md`
-and `PROOF_GUIDE.md` for the mathematical chain and exact conventions.
+For fixed identifier exponent `e`, packet-count exponent `b`, packet-width
+upper factor `p`, and lower factor `l`, the proved constants are
+
+```text
+c = max (1024 * (1 + e + b)) (118 + e + b + p)
+q = c * l + 1
+startup rounds = 8 * R
+C = 463856467968 * 9 * (a + 2), where alpha <= a + 1
+```
+
+The actual word width is at most `c * Nat.clog 2 n`, and the bounds are
+
+```text
+T <= C * (diameter + k) * (Real.log n)^3
+Pr[T > C * q * OPT * (Real.log n)^3] <= n^(-alpha).
+```
+
+These explicit constants are generous. The formalization retains the
+paper's stated asymptotic guarantees. `PROOF_GUIDE.md` explains the entire
+mathematical chain, including the proofs replacing all related-work inputs.
 
 ## Reproduction and integrity
 
-After extracting `congest_broadcast_lean.zip`, run from its project folder:
+After extracting `congest_broadcast_from_axioms.zip`, run these commands
+from its `congest_broadcast_lean` directory:
 
 ```sh
 lake exe cache get
@@ -104,9 +124,12 @@ python3 proof_tools/check_sources.py
 sha256sum -c SOURCE_MANIFEST.sha256
 ```
 
-Lean's `elan` manager must be installed. The first run needs network access
-to obtain the pinned toolchain/dependencies. The archive excludes the
-compiler, dependency cache, temporary experiments, and input PDF.
-`BUILD_INFO.json` records machine-readable versions, results, and the source
-paper hash. `SOURCE_MANIFEST.sha256` covers every delivered project file
-except the manifest itself.
+Lean's `elan` manager must be installed. A new environment needs network
+access to obtain the pinned compiler and dependencies. The archive excludes
+the compiler, dependency cache, temporary experiments, and the input PDF.
+All project proofs, required vendored flow proofs, attribution and license,
+dependency pins, final logs, and proof documentation are included.
+
+`BUILD_INFO.json` records the versions, check results, axiom reports, and
+source-paper identity. `SOURCE_MANIFEST.sha256` covers every delivered
+project file except the manifest itself.

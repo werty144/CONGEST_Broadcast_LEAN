@@ -1,28 +1,28 @@
 {
   "project": "congest_broadcast",
-  "verification_date": "2026-12-16",
+  "verification_date": "2026-12-17",
   "user_timezone": "Europe/Zurich",
-  "main_theorem": "Congest.UniformTheorem.theorem_1_1",
+  "main_theorem": "Congest.ClosedTheorem.theorem_1_1",
   "post_startup_theorem": "Congest.Main.theorem_1_1",
   "lean_version": "4.24.0",
   "lean_commit": "797c613eb9b6d4ec95db23e3e00af9ac6657f24b",
   "mathlib_version": "v4.24.0",
   "mathlib_commit": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
   "mathlib_tracked_files_modified": false,
-  "project_modules": 130,
-  "lean_source_files_including_aggregate_and_audit": 132,
-  "lean_source_lines": 29882,
+  "project_modules": 184,
+  "lean_source_files_including_aggregate_and_audit": 186,
+  "lean_source_lines": 37988,
   "verification": [
     {
       "command": "lake build",
       "exit_code": 0,
-      "jobs": 7482,
+      "jobs": 7536,
       "log": "verification/build.log"
     },
     {
       "command": "lake env lean Audit.lean",
       "exit_code": 0,
-      "audited_declarations": 23,
+      "audited_declarations": 36,
       "log": "verification/axioms.log"
     },
     {
@@ -32,6 +32,71 @@
     }
   ],
   "axiom_reports": {
+    "Congest.ClosedTheorem.theorem_1_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Congest.ClosedTheorem.provedPriorFacts": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Congest.ConcreteBFS.reference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Congest.CodingCut.eval_agree_of_record_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Congest.CodingCut.information_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Congest.CodingCut.tau_le_fixed_width": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Congest.ConcreteBenchmark.deterministic_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Congest.TemporalCuts.cut_superadditive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Congest.TemporalCuts.tau_good": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Congest.ShortSourcePaths.sourcePaths_at_tau": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Congest.PrefixSystem.System.exists_decomposition": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Congest.TerminalProjection.assemble_packing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Congest.TerminalPacking.terminalPacking_of_sourcePaths": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Congest.UniformTheorem.theorem_1_1": [
       "propext",
       "Classical.choice",
@@ -148,15 +213,33 @@
       "Quot.sound"
     ]
   },
-  "explicit_reference_hypotheses": [
-    "Congest.MainAnalysis.PriorFacts",
-    "Congest.Bootstrap.UniformBFSReference"
+  "explicit_reference_hypotheses": [],
+  "discharged_reference_interfaces": [
+    {
+      "interface": "Congest.MainAnalysis.PriorFacts",
+      "construction": "Congest.ClosedTheorem.provedPriorFacts"
+    },
+    {
+      "interface": "Congest.Bootstrap.UniformBFSReference",
+      "construction": "Congest.ConcreteBFS.reference"
+    }
   ],
+  "vendored_proof_source": {
+    "repository": "https://github.com/cslib-community/cslib-frontier",
+    "commit": "7c25159ebb6c524deab1ccb0128ec99b9b4c1baf",
+    "license": "Apache-2.0",
+    "directory": "Congest/ResidualVendor",
+    "checked_with_pinned_lean": true
+  },
   "source_paper": {
     "title": "Optimal Congest Broadcast",
-    "uploaded_name": "optimal_congest_broadcast (2).pdf",
+    "uploaded_name": "optimal_congest_broadcast (2)(3).pdf",
     "sha256": "064003cc51deb559aba5b96a5f99349f5e3f32677a2f490f21b4d1d9c16d9cd8",
     "target": "Theorem 1.1 (page 2), restated as Theorem A.1"
+  },
+  "input_archive": {
+    "uploaded_name": "congest_broadcast_lean.zip",
+    "sha256": "b8c26c31e94fd317ec2e35a860168bf0a71c4e0d63141d5b9eee05060bb9c2d6"
   },
   "manifest": "SOURCE_MANIFEST.sha256"
 }

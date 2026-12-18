@@ -1,4 +1,5 @@
-Source audit passed: 132 Lean files; 29882 source lines.
+Source audit passed: 186 Lean files; 37988 source lines.
 No placeholders, custom axiom declarations, unsafe definitions, native_decide,
 external implementations, or kernel-checking bypasses were found.
-Related-work facts remain explicit hypotheses; see README.md and Audit.lean.
+Public closed theorem: Congest.ClosedTheorem.theorem_1_1.
+Theorem hypotheses and logical dependencies are inspected separately in Audit.lean.

@@ -58,7 +58,7 @@ def uncomment(text: str) -> str:
 
 
 root = Path(__file__).resolve().parents[1]
-files = sorted((root / "Congest").glob("*.lean"))
+files = sorted((root / "Congest").rglob("*.lean"))
 for entry in ("Congest.lean", "Audit.lean"):
     if (root / entry).is_file():
         files.append(root / entry)
@@ -81,4 +81,5 @@ if errors:
 print(f"Source audit passed: {len(files)} Lean files; {lines} source lines.")
 print("No placeholders, custom axiom declarations, unsafe definitions, native_decide,")
 print("external implementations, or kernel-checking bypasses were found.")
-print("Related-work facts remain explicit hypotheses; see README.md and Audit.lean.")
+print("Public closed theorem: Congest.ClosedTheorem.theorem_1_1.")
+print("Theorem hypotheses and logical dependencies are inspected separately in Audit.lean.")

@@ -6,11 +6,11 @@ import Congest.SelectedDelivery
 /-!
 # The checked quantitative conclusion of Theorem 1.1
 
-`PriorFacts` isolates the three graph facts supplied by [12] and the existence
-of ordinary deterministic broadcast. The comparison constant is an explicit
-parameter, so a uniform instance of the cited result uses the same constant
-for every graph. All optimizer, sampling, hierarchy, and doubling bounds are
-proved in this development; none is a field of this reference interface.
+`PriorFacts` is the modular interface for the graph facts and the existence
+of deterministic broadcast. `ClosedTheorem.provedPriorFacts` constructs
+every field from proved results. The comparison constant is explicit and
+uniform across graphs. All optimizer, sampling, hierarchy, and doubling
+bounds are proved here; none is a field of this interface.
 
 The universal local program realizing the recorded-history law is a separate
 construction. This file does not identify a graph-indexed mathematical law
@@ -25,11 +25,10 @@ universe u
 variable {V : Type u} [Fintype V] [DecidableEq V]
 variable (G : SimpleGraph V) [DecidableRel G.Adj]
 
-/-- Reference contracts for fixed bandwidths. The lower-bound theorem from
-[12] applies with the constant appropriate to the fixed ratio between link
-bits and packet bits. `SourcePaths` is [12, Lemma 8], and `TerminalPacking`
-is the packing established in the proof of [12, Theorem 2], as recorded in
-the supplied paper's Appendix B. -/
+/-- Modular graph certificates for fixed bandwidths. These correspond to
+the source-path, terminal-packing, and cut facts in Appendix B and its cited
+proofs. The closed theorem supplies all fields using `TemporalCuts`,
+`ShortSourcePaths`, `TerminalPacking`, and `ConcreteBenchmark`. -/
 structure PriorFacts (source : V) (k payloadBits linkBits : ℕ) (comparison : ℝ) where
   tau : ℕ
   tau_pos : 0 < tau

@@ -1,3 +1,16 @@
+'Congest.ClosedTheorem.theorem_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Congest.ClosedTheorem.provedPriorFacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Congest.ConcreteBFS.reference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Congest.CodingCut.eval_agree_of_record_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Congest.CodingCut.information_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Congest.CodingCut.tau_le_fixed_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Congest.ConcreteBenchmark.deterministic_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Congest.TemporalCuts.cut_superadditive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Congest.TemporalCuts.tau_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Congest.ShortSourcePaths.sourcePaths_at_tau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Congest.PrefixSystem.System.exists_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Congest.TerminalProjection.assemble_packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Congest.TerminalPacking.terminalPacking_of_sourcePaths' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Congest.UniformTheorem.theorem_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Congest.UniformTheorem.of_post_guarantees' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Congest.Main.proved_protocol' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -29,3 +42,36 @@ Congest.Main.Guarantees.{u} {V : Type u} [Fintype V] [LinearOrder V] (G : Simple
 Congest.MainAnalysis.PriorFacts.{u} {V : Type u} [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj]
   (source : V) (k payloadBits linkBits : ℕ) (comparison : ℝ) : Type
 Congest.Bootstrap.UniformBFSReference.{u} (idExponent packetExponent : ℕ) : Type (u + 1)
+Congest.ClosedTheorem.theorem_1_1.{u} (α : ℝ) (idExponent packetExponent payloadExponent lowerFactor : ℕ) :
+  ∃ program,
+    program.reference = Congest.ConcreteBFS.reference idExponent packetExponent ∧
+      (∀ (V : Type u) [inst : Fintype V] [inst_1 : LinearOrder V] (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj]
+          (source : V) (k bits : ℕ) (ids : V ↪ ℕ) (payload : Fin k → Congest.Bootstrap.Packet bits),
+          Fintype.card V = 1 →
+            ∀ (v : V),
+              program.startOrReturn ids (Congest.Bootstrap.rawView G v) (Congest.Bootstrap.inputAt source payload v) =
+                Sum.inl (some (List.ofFn payload))) ∧
+        ∀ (V : Type u) [inst : Fintype V] [inst_1 : LinearOrder V] (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj]
+          (hG : G.Connected) (source : V) (k bits : ℕ) (hk : 0 < k) (hn : 2 ≤ Fintype.card V) (ids : V ↪ ℕ)
+          (hid : ∀ (v : V), ids v ≤ Fintype.card V ^ idExponent) (payload : Fin k → Congest.Bootstrap.Packet bits),
+          k ≤ Fintype.card V ^ packetExponent →
+            Nat.clog 2 (Fintype.card V) ≤ lowerFactor * bits →
+              bits ≤ payloadExponent * Nat.clog 2 (Fintype.card V) →
+                Congest.UniformTheorem.Guarantees G hG program source k bits hk hn ids hid payload payloadExponent
+                  lowerFactor (Congest.ClosedTheorem.linkCoefficient idExponent packetExponent payloadExponent) α
+                  (Congest.ClosedTheorem.comparison idExponent packetExponent payloadExponent lowerFactor)
+                  (Congest.Benchmark.OPT G source k bits
+                    (Congest.ClosedTheorem.linkCoefficient idExponent packetExponent payloadExponent *
+                      Nat.clog 2 (Fintype.card V)))
+Congest.ClosedTheorem.provedPriorFacts.{u} {V : Type u} [Fintype V] [LinearOrder V] (G : SimpleGraph V)
+  [DecidableRel G.Adj] (hG : G.Connected) (source : V) (k bits : ℕ) (hk : 0 < k) (hn : 2 ≤ Fintype.card V)
+  (packetExponent payloadExponent lowerFactor coefficient : ℕ) (hpackets : k ≤ Fintype.card V ^ packetExponent)
+  (hlower : Nat.clog 2 (Fintype.card V) ≤ lowerFactor * bits)
+  (hupper : bits ≤ payloadExponent * Nat.clog 2 (Fintype.card V))
+  (hcoefficient : packetExponent + payloadExponent ≤ coefficient) :
+  Congest.MainAnalysis.PriorFacts G source k bits (coefficient * Nat.clog 2 (Fintype.card V))
+    ↑(coefficient * lowerFactor + 1)
+Congest.ConcreteBFS.reference.{u} (e b : ℕ) : Congest.Bootstrap.UniformBFSReference e b
+Congest.TerminalPacking.terminalPacking_of_sourcePaths.{u} {V : Type u} [Fintype V] [DecidableEq V] (G : SimpleGraph V)
+  (source : V) (k tau : ℕ) (hTau : 0 < tau) (hpaths : Congest.ReferenceReduction.SourcePaths G source k tau) :
+  Congest.ReferenceReduction.TerminalPacking G source k tau
